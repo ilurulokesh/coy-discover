@@ -8,6 +8,7 @@ A swipe-based discovery feature for Coy, built as a standalone app: a tab bar wi
 ## Run it
 
 ```bash
+cd coy-discover
 npm install
 npm run dev          # http://localhost:3000
 npm test             # backend logic tests (node:test, no extra deps)
