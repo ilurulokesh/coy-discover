@@ -1,4 +1,4 @@
-cd coy-discover
+
 # Coy · Discover tab
 
 A swipe-based discovery feature for Coy, built as a standalone app: a tab bar with a blank **Home** placeholder and a working **Discover** tab. Likes stay secret until they are mutual.
